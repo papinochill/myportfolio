@@ -1,0 +1,785 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  scroll-behavior: smooth;
+}
+@font-face {
+  font-family: gta;
+  src: url(../fonts/Pricedown\ Bl.otf);
+}
+
+body {
+  background-image: url(../images/tommyV.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: navy;
+  border-bottom: 5px rgb(255, 255, 255) solid;
+  padding: 5px 10px;
+  min-height: 7dvh;
+  width: 100%;
+  transition: transform 0.3s ease-in-out;
+}
+
+header.hide {
+  transform: translateY(-110%);
+}
+
+header .logo,
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(0, 0, 75);
+  padding: 10px;
+  border-radius: 5px;
+  gap: 5px;
+}
+
+header .logo p,
+header nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s ease;
+  border-bottom: 1px solid transparent;
+  font-weight: bold;
+}
+header .logo img {
+  width: 20px;
+  height: 20px;
+}
+header nav {
+  gap: 10px;
+}
+header nav a:hover {
+  padding: 0 10px;
+  border-bottom: 1px solid gold;
+  color: gold;
+  font-weight: bold;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main .cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(
+    45deg,
+    rgb(0, 255, 255, 0.7),
+    rgb(255, 0, 230, 0.7)
+  );
+  border-bottom: white 5px solid;
+  width: 100%;
+  height: 75dvh;
+  gap: 50px;
+}
+
+main .cover .message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+main .cover img {
+  width: 150px;
+  height: 150px;
+  margin-right: 10px;
+  padding: 15px;
+  border-radius: 50%;
+  background-color: navy;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+main .cover h1 {
+  color: white;
+  font-size: 90px;
+  text-align: center;
+  font-family: gta;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+main .cover .buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+main .cover .buttons a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  background: white;
+  font-size: 32px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+main .cover .buttons a:hover {
+  background: rgb(255, 0, 230);
+  color: white;
+  padding: 10px 40px;
+  border-radius: 0px;
+}
+main .cover .buttons p {
+  color: white;
+  font-size: 14px;
+  text-align: center;
+}
+
+main #fullDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background-color: rgba(8, 8, 75, 0.8);
+  color: white;
+  height: 100dvh;
+  width: 100%;
+}
+main #fullDetails h2 {
+  font-size: 36px;
+  font-family: gta;
+}
+
+main #fullDetails #resume {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  width: 100%;
+  height: 100%;
+}
+
+#resume .left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+  padding: 20px;
+  width: 50%;
+  height: 100%;
+}
+
+#resume .left img {
+  width: 500px;
+  height: 500px;
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+  padding: 10px;
+}
+
+#resume .right {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+  padding: 20px;
+  width: 50%;
+  height: 100%;
+  border: 3px solid white;
+  background-color: rgba(0, 163, 163, 0.75);
+  border-radius: 20px;
+}
+
+#resume .right .details {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: center;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+#resume .right h1 {
+  font-size: 63px;
+  margin-bottom: -20px;
+  font-family: gta;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+#resume .right p {
+  font-size: 24px;
+}
+
+#resume .right fieldset {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  flex-direction: column;
+  padding: 10px;
+  gap: 10px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 10px;
+  width: 100%;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 10px;
+  width: 100%;
+}
+label p,
+label strong,
+label a {
+  font-size: 16px;
+  color: white;
+}
+
+label img {
+  width: 30px;
+  height: 30px;
+}
+
+legend {
+  background-color: #fff;
+  border-radius: 10px;
+  color: navy;
+  padding: 2px 5px;
+}
+
+.bio span {
+  text-align: justify;
+  font-size: 16px;
+}
+
+.projectsBtn {
+  text-decoration: none;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  background: white;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 10px;
+  width: 100%;
+  transition: 0.3s ease;
+}
+.projectsBtn:hover {
+  background: rgb(255, 7, 226);
+  color: white;
+}
+
+#projects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  height: 100dvh;
+  width: 100%;
+  padding: 20px;
+  color: black;
+  background-color: rgba(235, 65, 218, 0.7);
+}
+
+#projects .container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.container .title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+  padding: 20px;
+  gap: 5px;
+}
+
+.title h1 {
+  font-size: 36px;
+  color: white;
+  font-family: gta;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.title span {
+  font-size: 18px;
+  color: white;
+}
+
+#projects .container .contents {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+#projects .container .contents a {
+  text-decoration: none;
+  color: black;
+}
+
+figure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: white;
+  border: 3px solid transparent;
+  transition: 0.3s ease;
+}
+figure:hover{
+  border: 3px solid rgb(255, 0, 230);
+}
+
+figure img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+figure .used {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid;
+  border-radius: 20px;
+  padding: 10px;
+  gap: 10px;
+  width: 100%;
+}
+
+figure .used img {
+  width: 30px;
+  height: 30px;
+}
+
+footer {
+  background-color: #ffffff9f;
+  text-align: center;
+  padding: 20px;
+}
+
+@media screen and (max-width: 1024px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  header .logo p,
+  header nav a {
+    font-size: 14px;
+  }
+
+  main .cover {
+    height: auto;
+    min-height: 75dvh;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  main .cover h1 {
+    font-size: clamp(45px, 8vw, 75px);
+  }
+
+  main .cover img {
+    width: 130px;
+    height: 130px;
+  }
+
+  main .cover .buttons a {
+    font-size: 26px;
+  }
+
+  main #fullDetails {
+    height: auto;
+    min-height: 100dvh;
+  }
+
+  main #fullDetails h2 {
+    font-size: 32px;
+  }
+
+  main #fullDetails #resume {
+    gap: 15px;
+    padding: 10px;
+  }
+
+  #resume .left,
+  #resume .right {
+    padding: 15px;
+  }
+
+  #resume .left img {
+    width: 350px;
+    height: 350px;
+  }
+
+  #resume .right h1 {
+    font-size: 42px;
+    margin-bottom: 0;
+  }
+
+  #resume .right p {
+    font-size: 18px;
+  }
+
+  .bio span {
+    font-size: 16px;
+  }
+
+  label p,
+  label strong,
+  label a {
+    font-size: 14px;
+  }
+
+  #projects {
+    height: auto;
+    min-height: 100dvh;
+  }
+
+  #projects .container .contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 767px) {
+  header {
+    flex-direction: column;
+    position: sticky;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  header .logo,
+  header nav {
+    width: 100%;
+  }
+
+  header nav {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  header .logo p,
+  header nav a {
+    font-size: 14px;
+  }
+
+  main .cover {
+    min-height: 85dvh;
+    height: auto;
+    padding: 40px 15px;
+    gap: 25px;
+  }
+
+  main .cover img {
+    width: 110px;
+    height: 110px;
+    margin: 0;
+    padding: 10px;
+  }
+
+  main .cover h1 {
+    font-size: clamp(35px, 9vw, 55px);
+  }
+
+  main .cover .buttons a {
+    font-size: 22px;
+    padding: 10px 20px;
+  }
+
+  main #fullDetails {
+    height: auto;
+    min-height: 100dvh;
+    padding: 15px;
+  }
+
+  main #fullDetails h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  main #fullDetails #resume {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    gap: 20px;
+  }
+
+  #resume .left,
+  #resume .right {
+    width: 100%;
+    height: auto;
+  }
+
+  #resume .left img {
+    width: min(300px, 80vw);
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  #resume .right {
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  #resume .right .details {
+    align-items: center;
+    text-align: center;
+  }
+
+  #resume .right h1 {
+    font-size: 38px;
+    margin-bottom: 0;
+  }
+
+  #resume .right p {
+    font-size: 17px;
+  }
+
+  #resume .right fieldset {
+    text-align: left;
+  }
+
+  .info,
+  label {
+    flex-wrap: wrap;
+  }
+
+  label p,
+  label strong,
+  label a {
+    font-size: 14px;
+  }
+
+  label img {
+    width: 25px;
+    height: 25px;
+  }
+
+  .bio span {
+    font-size: 16px;
+  }
+
+  .projectsBtn {
+    font-size: 20px;
+  }
+
+  #projects {
+    height: auto;
+    min-height: 100dvh;
+    padding: 15px;
+  }
+
+  #projects .container {
+    height: auto;
+  }
+
+  .title h1 {
+    font-size: 30px;
+  }
+
+  .title span {
+    font-size: 15px;
+  }
+
+  #projects .container .contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+
+  figure {
+    padding: 12px;
+  }
+
+  figure img {
+    width: 75px;
+    height: 75px;
+  }
+
+  figure .used {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  figure .used img {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /* HEADER */
+  header {
+    padding: 8px;
+  }
+
+  header .logo,
+  header nav {
+    padding: 8px;
+  }
+
+  header nav {
+    gap: 8px 12px;
+  }
+
+  header .logo p,
+  header nav a {
+    font-size: 12px;
+  }
+
+  header .logo img {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* COVER */
+  main .cover {
+    min-height: 80dvh;
+    padding: 30px 10px;
+  }
+
+  main .cover img {
+    width: 90px;
+    height: 90px;
+  }
+
+  main .cover h1 {
+    font-size: clamp(30px, 10vw, 45px);
+  }
+
+  main .cover .buttons a {
+    font-size: 18px;
+  }
+
+  main .cover .buttons p {
+    font-size: 12px;
+  }
+
+  /* FULL DETAILS */
+  main #fullDetails {
+    padding: 10px;
+  }
+
+  main #fullDetails h2 {
+    font-size: 24px;
+  }
+
+  /* RESUME */
+  main #fullDetails #resume {
+    padding: 5px;
+  }
+
+  #resume .left,
+  #resume .right {
+    padding: 12px;
+  }
+
+  #resume .left img {
+    width: min(230px, 75vw);
+  }
+
+  #resume .right h1 {
+    font-size: 30px;
+  }
+
+  #resume .right p {
+    font-size: 15px;
+  }
+
+  .bio span {
+    font-size: 14px;
+  }
+
+  label p,
+  label strong,
+  label a {
+    font-size: 12px;
+  }
+
+  label img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .projectsBtn {
+    font-size: 17px;
+  }
+
+  /* PROJECTS */
+  .title h1 {
+    font-size: 25px;
+  }
+
+  .title span {
+    font-size: 13px;
+  }
+
+  #projects .container .contents {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  figure {
+    padding: 15px;
+  }
+
+  figure img {
+    width: 90px;
+    height: 90px;
+  }
+
+  figure .used {
+    gap: 5px;
+  }
+
+  footer {
+    font-size: 12px;
+    padding: 15px;
+  }
+}
