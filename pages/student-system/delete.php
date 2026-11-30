@@ -34,6 +34,7 @@ if ($record && $isPost) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Delete Student - Student Information System</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <h1>Delete Student</h1>

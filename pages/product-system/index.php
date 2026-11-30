@@ -14,6 +14,7 @@ $records = $pdo->query('SELECT id, product_name, category, price, stock FROM pro
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product Information System</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <h1>Product Information System</h1>

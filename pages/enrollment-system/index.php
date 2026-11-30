@@ -14,6 +14,7 @@ $records = $pdo->query('SELECT id, student_number, student_name, course_name, se
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Enrollment Information System</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <h1>Enrollment Information System</h1>

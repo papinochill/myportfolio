@@ -14,6 +14,7 @@ $records = $pdo->query('SELECT id, guest_name, room_number, check_in, check_out 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hotel Booking Information System</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <h1>Hotel Booking Information System</h1>
